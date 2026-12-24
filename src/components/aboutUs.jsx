@@ -90,12 +90,12 @@ export default function AboutUs() {
                 />
               </a>
               <a
-                href="https://linkedin.com/in/suryateja222"
+                href="https://www.linkedin.com/in/suryadw/"
                 className="group relative"
               >
                 <img
                   src={`${process.env.REACT_APP_STORAGE}assets/linkedin.webp`}
-                  alt="LinkedIn of Surya https://linkedin.com/in/suryateja222"
+                  alt="LinkedIn of Surya https://www.linkedin.com/in/suryadw/"
                   className="duration-400 h-10 w-10 scale-[1] rounded-full shadow-xl transition-all ease-in-out hover:scale-[1.1] hover:shadow-2xl"
                   loading="lazy"
                 />
@@ -280,12 +280,12 @@ export default function AboutUs() {
             </span>
           </a>
           <a
-            href="https://linkedin.com/in/suryateja222"
+            href="https://www.linkedin.com/in/suryadw/"
             className="group relative"
           >
             <img
               src={`${process.env.REACT_APP_STORAGE}assets/linkedin.webp`}
-              alt="LinkedIn of Surya https://linkedin.com/in/suryateja222"
+              alt="LinkedIn of Surya https://www.linkedin.com/in/suryadw/"
               className="duration-400 h-10 w-10 scale-[1] rounded-full shadow-xl transition-all ease-in-out hover:scale-[1.1] hover:shadow-2xl"
               loading="lazy"
             />
